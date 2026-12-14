@@ -1,6 +1,6 @@
 # dsh-wsl-obscura
 
-> **DSH 0.3.0-rc.1:** verified against DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+> **DSH 0.3.0-rc.2:** verified against DeepSeek Harness `0.3.0-rc.2` (`engines.dsh: ^0.3.0-rc.2`).
 > **Kit install:** see [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit). This plugin is **optional** (headless engine) — not part of `KIT_SET=daily`. Fault tree: [TROUBLESHOOTING](https://github.com/173787247/dsh-wsl-kit/blob/master/docs/TROUBLESHOOTING.md).
 
 DeepSeek Harness tools for **[Obscura](https://github.com/h4ckf0r0day/obscura)** — a Rust headless browser — from **WSL**:
@@ -22,8 +22,8 @@ DeepSeek Harness tools for **[Obscura](https://github.com/h4ckf0r0day/obscura)**
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-wsl-obscura` **0.1.0** |
-| **Minimum dsh** | ≥ **0.3.0-rc.1** (web UI one-shot `?token=` on Windows relay `:3081`) |
-| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.1`**) — single source of truth for the suite |
+| **Minimum dsh** | ≥ **0.3.0-rc.2** (web UI one-shot `?token=` on Windows relay `:3081`) |
+| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.2`**) — single source of truth for the suite |
 | **Kit set** | optional — **not** in default `KIT_SET` lists |
 | **Cloud Flash** | Use model id **`deepseek-flash`** (V4.1 Flash) in `~/.dsh/settings.yaml` / `llm-deepseek` — not configured by this plugin |
 | **Agent Teams** | Core support in dsh rc.2 (named subagents + shared task board); the old experimental profile is retired. Not required here |
